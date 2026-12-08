@@ -1,0 +1,54 @@
+name: SimpleHomes
+version: '${version}'
+main: io.github.hsdhdxhhx.simplehomes.SimpleHomesPlugin
+api-version: '1.21'
+description: Lightweight multi-home plugin with warmup, cooldown, and per-player YAML storage.
+author: hsdhdxhhx
+
+commands:
+  sethome:
+    description: Set a home at your current location.
+    usage: /sethome [name]
+    permission: simplehomes.sethome
+  home:
+    description: Teleport to one of your homes.
+    usage: /home [name]
+    permission: simplehomes.home
+  delhome:
+    description: Delete one of your homes.
+    usage: /delhome <name>
+    permission: simplehomes.delhome
+  homes:
+    description: List your saved homes.
+    usage: /homes
+    permission: simplehomes.homes
+  simplehomes:
+    description: Administrative commands for SimpleHomes.
+    usage: /simplehomes reload
+    permission: simplehomes.admin
+
+permissions:
+  simplehomes.sethome:
+    description: Allows setting homes.
+    default: true
+  simplehomes.home:
+    description: Allows teleporting to homes.
+    default: true
+  simplehomes.delhome:
+    description: Allows deleting homes.
+    default: true
+  simplehomes.homes:
+    description: Allows listing homes.
+    default: true
+  simplehomes.admin:
+    description: Allows reloading SimpleHomes configuration.
+    default: op
+  simplehomes.limit.unlimited:
+    description: Removes the home limit for a player.
+    default: op
+  simplehomes.bypass.warmup:
+    description: Bypasses teleport warmup.
+    default: op
+  simplehomes.bypass.cooldown:
+    description: Bypasses teleport cooldown.
+    default: op
